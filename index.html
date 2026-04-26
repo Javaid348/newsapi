@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Global Pulse | News Explorer</title> 
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <h1>Global Pulse</h1>
+            <div class="search-container">
+                <input type="text" id="search-input" placeholder="Search for news...">
+                <button id="search-button">Search</button>
+            </div>
+        </div>
+    </header>
+
+    <div class="categories" id="category-filters">
+        <button class="active" onclick="handleCategoryClick(this, 'general')">General</button>
+        <button onclick="handleCategoryClick(this, 'business')">Business</button>
+        <button onclick="handleCategoryClick(this, 'entertainment')">Entertainment</button>
+        <button onclick="handleCategoryClick(this, 'health')">Health</button>
+        <button onclick="handleCategoryClick(this, 'science')">Science</button>
+        <button onclick="handleCategoryClick(this, 'sports')">Sports</button>
+        <button onclick="handleCategoryClick(this, 'technology')">Technology</button>
+    </div>
+
+    <div id="loading" style="display: none;">
+        Fetching the latest stories for you...
+    </div>
+
+    <div id="news-container" class="news-container">
+        <!-- News articles will be loaded here by JavaScript -->
+    </div>
+
+    <script src="scripts.js"></script>
+</body>
+</html>
